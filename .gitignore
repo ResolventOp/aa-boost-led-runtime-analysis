@@ -1,0 +1,35 @@
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Miscellaneous temporary / log files
+*.tmp
+*.log
+*.bak
+*.old
+
+# Microsoft Excel
+~$*.xlsx
+~$*.xlsm
+
+# Mathematica
+*.mx
+*.m~
+*.nb~
+*.wl~
+
+# KiCad
+*.kicad_prl
+*.kicad_pro-bak
+*.bck
+*.autosave
+*-bak
+fp-info-cache
+sym-lib-table
+
+# LTspice
+*.raw
+*.net
+*.op.raw
+*.step.raw
